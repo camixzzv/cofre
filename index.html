@@ -1,0 +1,36 @@
+ <!DOCTYPE html>
+ <html lang="pt-BR">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Cofre</title>
+        <link rel="stylesheet" href="css/style.css">
+    </head>
+    <body>
+
+ <h1 id="titulo">Cofre da Camis</h1> 
+
+<div class="quadrado-arredondado">
+  <img id="cofre" src="img/fechado.png">
+  <div id="formulario">
+  <form>
+  <label for="numero">Digite um número:</label>
+  <input type="number" id="numero" name="numero" min="1" max="50" step="1">
+  <button type="button" id="abrir">abrir cofre</button>
+</form>
+
+<p id="mensagem"></p>
+<p id="tentativas"> 7 </p>
+</div>
+</div>
+<div id="overlay">
+     <div id="conteudo">
+      <h2>Você acertou, cofre desbloqueado!</h2>
+      <p>Você precisou de <spam id="numero-tentativas">x</spam> tentativas.</p>
+      <button type="button" id="jogar">Jogar Novamente</button>
+     </div>
+</div> 
+        <script src="js/script.js"></script>
+    </body>
+ </html>
+ 

@@ -1,0 +1,49 @@
+ 
+ .quadrado-arredondado {
+  width: 500px;
+  height: 500px;
+  margin: 0 auto;
+  border: 6px solid #000000;
+  border-radius: 20px;
+  background-color: transparent;
+  padding: 20px;
+  display: flex;
+  justify-content: center;
+  text-align: center;
+  align-items: center;
+
+}
+#formulario {
+  text-align: left;
+  margin-left: 20px;
+}
+#cofre {
+  width: 250px;
+}
+#overlay {
+  position: absolute;
+  top: 0px;
+  left: 0px;
+  width: 100%;
+  height: 100%;
+  background-color: #000000a9;
+  z-index: 9998;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  visibility: hidden;
+
+}
+#conteudo {
+  text-align: center;
+  width: 300px;
+  padding: 20px;
+  border-radius: 15px;
+  background-color: #ffffff;
+
+
+}
+#titulo {
+  margin: 0 auto;
+  text-align: center;
+}
